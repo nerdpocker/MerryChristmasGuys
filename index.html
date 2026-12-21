@@ -151,6 +151,8 @@ svg.t{height:min(40svh,380px)}
 .tk.used{filter:drop-shadow(0 6px 14px rgba(0,0,0,.4)) saturate(.7)}
 footer{text-align:center;color:var(--mute);font-size:1rem;padding-bottom:50px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+#letterSec{display:block;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#letterSec .wrap{margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center}
 </style>
 </head>
 <body>
@@ -232,7 +234,7 @@ footer{text-align:center;color:var(--mute);font-size:1rem;padding-bottom:50px}
   <div class="lock" id="lock" data-t="lockText"></div>
   <div id="open">
     <div class="letter">
-      <p><span data-t="letterHi"></span> <span contenteditable="true" spellcheck="false" id="n2"></span>,</p>
+      <p><span data-t="letterHi"></span></p>
       <p contenteditable="true" spellcheck="false" style="border:0" data-t="letter1"></p>
       <p contenteditable="true" spellcheck="false" style="border:0" data-t="letter2"></p>
       <p class="ttd"><span data-t="signoff"></span><br><span contenteditable="true" spellcheck="false" id="n3"></span></p>
@@ -324,27 +326,7 @@ footer{text-align:center;color:var(--mute);font-size:1rem;padding-bottom:50px}
     lockText:"There’s a letter in here for you. Light up all the ornaments first.",
     letterHi:"Merry Christmas, My Favorite People! 🎄💌",
     letter1:"To Kayina, Drystan, Aresh, and Joshua.",
-    letter2:"Hellooo, guysss! First of all, Merry Christmas to all of you! Semoga Natal tahun ini dipenuhi banyak kebahagiaan, kehangatan, dan hal-hal kecil yang bikin kalian senyum. I hope all your wishes come true, even the little things you've been secretly wishing for.
-
-Makasih yaa udah hadir dengan segala keunikan, kerandoman, dan tingkah absurd kalian masing-masing. I'm genuinely happy that, out of so many people on the internet, I somehow got the chance to know you guys. Siapa sangka dari dunia virtual ini aku bisa kenal orang-orang sebaik dan seseru kalian.
-
-Even though we've only known each other through our screens, your presence still means a lot to me. Walaupun kita punya kehidupan masing-masing, semoga pertemanan kecil ini tetap bisa jadi salah satu hal menyenangkan di keseharian kita.
-
-Kalau tahun ini terasa berat dan banyak hal yang nggak berjalan sesuai harapan, it's totally okay. You don't have to figure everything out at once. Makasih udah bertahan dan berusaha sejauh ini, bahkan di hari-hari yang mungkin nggak kalian ceritain ke siapa pun. I hope you're proud of yourselves, because you guys have come this far.
-
-Semoga tahun depan lebih baik buat kalian. More happiness, less overthinking, more laughter, and fewer tears. Semoga rezekinya makin lancar, semua urusannya dipermudah, dan apa pun yang lagi kalian perjuangkan sekarang bisa membuahkan hasil yang baik.
-
-Please take good care of yourselves, okay? Jangan lupa makan, istirahat yang cukup, dan jangan terlalu maksain diri kalau emang lagi capek. You deserve to rest, to feel loved, and to be genuinely happy. Jangan lupa juga buat sesekali mengapresiasi diri sendiri, sekecil apa pun pencapaian kalian.
-
-Aku juga berharap kita masih bisa terus jadi bagian dari ini, masih bisa ngobrol random, saling ganggu, bercanda nggak jelas, dan sharing cerita apa aja. No matter how busy our real lives get, I hope we don't slowly become strangers to each other. It would be nice to have you guys around for a little longer, or maybe much longer.
-
-And if nobody has told you this lately, you're doing great, and your existence matters. Semoga kalian selalu dikelilingi orang-orang yang tulus, yang bisa menghargai dan menyayangi kalian tanpa bikin kalian merasa kurang.
-
-Once again, Merry Christmas, Kayina, Drystan, Aresh, and Joshua! Pokoknya, semua doa dan harapan baik buat kalian berempat. Semoga bahagia kalian nggak cuma datang di hari Natal, tapi juga di hari-hari biasa setelahnya.
-
-Sending you guys lots of love, the biggest virtual hugs, and endless Christmas blessings. I'm so grateful that our paths crossed in this little corner of the internet.
-
-Stay safe, stay happy, and keep being your silly, lovely selves. Luv u guys sooo muchhh! 🎅🏻🤍",
+    letter2:"Hellooo, guysss! First of all, Merry Christmas to all of you! Semoga Natal tahun ini dipenuhi banyak kebahagiaan, kehangatan, dan hal-hal kecil yang bikin kalian senyum. I hope all your wishes come true, even the little things you've been secretly wishing for.<br><br>Makasih yaa udah hadir dengan segala keunikan, kerandoman, dan tingkah absurd kalian masing-masing. I'm genuinely happy that, out of so many people on the internet, I somehow got the chance to know you guys. Siapa sangka dari dunia virtual ini aku bisa kenal orang-orang sebaik dan seseru kalian.<br><br>Even though we've only known each other through our screens, your presence still means a lot to me. Walaupun kita punya kehidupan masing-masing, semoga pertemanan kecil ini tetap bisa jadi salah satu hal menyenangkan di keseharian kita.<br><br>Kalau tahun ini terasa berat dan banyak hal yang nggak berjalan sesuai harapan, it's totally okay. You don't have to figure everything out at once. Makasih udah bertahan dan berusaha sejauh ini, bahkan di hari-hari yang mungkin nggak kalian ceritain ke siapa pun. I hope you're proud of yourselves, because you guys have come this far.<br><br>Semoga tahun depan lebih baik buat kalian. More happiness, less overthinking, more laughter, and fewer tears. Semoga rezekinya makin lancar, semua urusannya dipermudah, dan apa pun yang lagi kalian perjuangkan sekarang bisa membuahkan hasil yang baik.<br><br>Please take good care of yourselves, okay? Jangan lupa makan, istirahat yang cukup, dan jangan terlalu maksain diri kalau emang lagi capek. You deserve to rest, to feel loved, and to be genuinely happy. Jangan lupa juga buat sesekali mengapresiasi diri sendiri, sekecil apa pun pencapaian kalian.<br><br>Aku juga berharap kita masih bisa terus jadi bagian dari ini, masih bisa ngobrol random, saling ganggu, bercanda nggak jelas, dan sharing cerita apa aja. No matter how busy our real lives get, I hope we don't slowly become strangers to each other. It would be nice to have you guys around for a little longer, or maybe much longer.<br><br>And if nobody has told you this lately, you're doing great, and your existence matters. Semoga kalian selalu dikelilingi orang-orang yang tulus, yang bisa menghargai dan menyayangi kalian tanpa bikin kalian merasa kurang.<br><br>Once again, Merry Christmas, Kayina, Drystan, Aresh, and Joshua! Pokoknya, semua doa dan harapan baik buat kalian berempat. Semoga bahagia kalian nggak cuma datang di hari Natal, tapi juga di hari-hari biasa setelahnya.<br><br>Sending you guys lots of love, the biggest virtual hugs, and endless Christmas blessings. I'm so grateful that our paths crossed in this little corner of the internet.<br><br>Stay safe, stay happy, and keep being your silly, lovely selves. Luv u guys sooo muchhh! 🎅🏻🤍",
     signoff:"XOXO,",
     toGiftBtn:"Wait, there’s more",
     giftHint:"Got you a little something. Hold the ribbon till it comes undone.",
@@ -360,20 +342,19 @@ Stay safe, stay happy, and keep being your silly, lovely selves. Luv u guys sooo
   };
   /* ================= end of editable words ================= */
   document.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML=TEXT[e.getAttribute("data-t")]});
-  $("n1").textContent=TEXT.toName;$("n2").textContent=TEXT.toName;$("n3").textContent=TEXT.fromName;
+  $("n1").textContent=TEXT.toName;$("n3").textContent=TEXT.fromName;
   $("prog").textContent=TEXT.progress.replace("{n}",0);
   $("yr").textContent=new Date().getFullYear();
   var ST=[document.querySelector(".hero"),document.querySelector("section.tree"),$("letterSec")];
   function go(n){ST.forEach(function(e,i){e.classList.toggle("on",i===n)})}
   go(0);
   $("toLetter").onclick=function(){$("lock").style.display="none";$("open").classList.add("show");go(2)};
-  $("toGift").onclick=function(){$("open").classList.add("gift")};
+  $("toGift").onclick=function(){$("open").classList.add("gift");$("letterSec").scrollTop=0};
   /* nama */
-  var ids=["n1","n2","n3"],sv={};
+  var ids=["n1","n3"],sv={};
   
   ids.forEach(function(id){var el=$(id);if(sv[id])el.textContent=sv[id];
     el.addEventListener("input",function(){
-      if(id==="n1")$("n2").textContent=el.textContent;if(id==="n2")$("n1").textContent=el.textContent;
       var o={};ids.forEach(function(k){o[k]=$(k).textContent});});});
 
   /* salju + konfeti */
